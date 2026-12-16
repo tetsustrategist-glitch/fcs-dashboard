@@ -24,7 +24,7 @@
 <header><h1 style="margin:0; letter-spacing: 5px;">STRATEGIC COMMAND HUD</h1></header>
 <div class="dashboard-grid" id="hud-container"></div>
 <script>
-    const marketData = [{"name": "FANG+", "div": 18.65, "price": "16,379.35", "high": "19,720.91"}, {"name": "SMH (Semiconductor)", "div": -11.98, "price": "413.94", "high": "671.83"}, {"name": "QQQ (NASDAQ100)", "div": 18.33, "price": "631.86", "high": "762.86"}, {"name": "Gold (GLDM)", "div": 12.85, "price": "73.15", "high": "92.61"}];
+    const marketData = [{"name": "FANG+", "div": 18.12, "price": "16,305.56", "high": "19,720.91"}, {"name": "SMH (Semiconductor)", "div": NaN, "price": "nan", "high": "671.83"}, {"name": "QQQ (NASDAQ100)", "div": NaN, "price": "nan", "high": "762.86"}, {"name": "Gold (GLDM)", "div": NaN, "price": "nan", "high": "92.61"}];
     const container = document.getElementById('hud-container');
     marketData.forEach(item => {
         let statusClass = 'status-safe';
